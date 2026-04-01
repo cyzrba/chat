@@ -1,0 +1,22 @@
+appName = "chat_room"
+
+[postgresql]
+host = "127.0.0.1"
+name = "go_chat"
+password = "123456"
+port = 5432
+tablePrefix = ""
+user = "go_chat_user"
+
+[log]
+level = "debug"
+path = "logs/chat.log"
+
+[staticPath]
+filePath = "web/static/file/"
+
+[msgChannelType]
+channelType = "gochannel"
+
+kafkaHosts = "kafka:9092"
+kafkaTopic = "go-chat-message"

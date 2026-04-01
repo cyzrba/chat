@@ -1,0 +1,9 @@
+basePath: /api/v1
+host: localhost:8080
+info:
+  contact: {}
+  description: 这是一个聊天室项目的后端接口文档
+  title: Chat Room API
+  version: "1.0"
+paths: {}
+swagger: "2.0"
